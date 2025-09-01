@@ -1,0 +1,60 @@
+{
+  "@@locale": "fr",
+  "moviesListTitle": "Liste des Films",
+  "@moviesListTitle": {
+    "description": "Titre pour l'écran de liste des films"
+  },
+  
+  "movieDetailsTitle": "Détails du Film",
+  "@movieDetailsTitle": {
+    "description": "Titre pour l'écran de détails du film"
+  },
+  
+  "loading": "Chargement...",
+  "@loading": {
+    "description": "Texte de chargement"
+  },
+  
+  "error": "Erreur",
+  "@error": {
+    "description": "Message d'erreur"
+  },
+  
+  "retry": "Réessayer",
+  "@retry": {
+    "description": "Bouton de nouvelle tentative"
+  },
+  
+  "back": "Retour",
+  "@back": {
+    "description": "Bouton retour"
+  } ,
+
+  "light": "Clair",
+  "@light": {
+    "description": "Thème clair"
+  },
+  "dark": "Sombre",
+  "@dark": {
+    "description": "Thème sombre"
+  },
+  "system": "Système",
+  "@system": {
+    "description": "Thème système"
+  },
+  
+  "french": "Français",
+  "@french": {
+    "description": "Langue française"
+  },
+  
+  "english": "Anglais",
+  "@english": {
+    "description": "Langue anglaise"
+  },
+  
+  "language": "Langue",
+  "@language": {
+    "description": "Label du sélecteur de langue"
+  }
+}

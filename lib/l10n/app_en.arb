@@ -1,0 +1,62 @@
+{
+  "@@locale": "en",
+  "moviesListTitle": "Movies List",
+  "@moviesListTitle": {
+    "description": "Title for the movies list screen"
+  },
+  
+  "movieDetailsTitle": "Movie Details",
+  "@movieDetailsTitle": {
+    "description": "Title for the movie details screen"
+  },
+  
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading text"
+  },
+  
+  "error": "Error",
+  "@error": {
+    "description": "Error message"
+  },
+  
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button"
+  },
+  
+  "back": "Back",
+  "@back": {
+    "description": "Back button"
+  } ,
+
+
+  "light": "Light",
+  "@light": {
+    "description": "Light theme"
+  },
+  
+  "dark": "Dark",
+  "@dark": {
+    "description": "Dark theme"
+  },
+  "system": "System",
+  "@system": {
+    "description": "System theme"
+  },
+  
+  "french": "French",
+  "@french": {
+    "description": "French language"
+  },
+  
+  "english": "English",
+  "@english": {
+    "description": "English language"
+  },
+  
+  "language": "Language",
+  "@language": {
+    "description": "Language selector label"
+  }
+}
